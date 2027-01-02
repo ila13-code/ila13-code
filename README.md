@@ -8,7 +8,7 @@
 
   <p align="center">
     <b>BSc in Computer Science</b><br/>
-    Studying for <b>MSc in Artificial Intelligence & Computer Science</b> (Security)<br/>
+    <b>MSc in Artificial Intelligence & Computer Science</b> (Security)<br/>
     Working as a <b>Software Developer and Security Specialist</b>
   </p>
 
